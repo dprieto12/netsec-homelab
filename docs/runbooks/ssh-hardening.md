@@ -1,5 +1,5 @@
 # SSH Hardening for PVE Host
-These changes were put in place near the end of Phase 1 on 12/17 (see [12.17.26.md](../journal/12.17.26.md)) as SSH was configured, setting ideal permissions and requirements for users accessing the host via secure shell by editing the sshd_config file
+These changes were put in place near the end of Phase 1 on 12/17 (see [12-17-26.md](../journal/12-17-26.md)) as SSH was configured, setting ideal permissions and requirements for users accessing the host via secure shell by editing the sshd_config file
 
 ## What Changes & What Stays
 * **Disable Root Login:** 
