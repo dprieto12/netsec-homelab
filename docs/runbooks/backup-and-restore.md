@@ -35,4 +35,6 @@ Leaving backups solely on the PVE box leaves a vulnerability, though: If the ent
     ```
     * **Note:** ```rsync``` may be better for recurring copying to the same directory, since it will avoid duplicates. In my current usage, I create a new folder for every set of backups, so this has not been an issue yet.
 
+## _Related: Backup [Log](../journal/12-21-26.md) and [Config](../../configs/backup-hdd.md)
+
 

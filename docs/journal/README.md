@@ -2,6 +2,7 @@
 
 ## December 2026
 
+- [December 24, 2026 — Network Planning & Documentation](12-24-26.md) — Planned the network architecture for Phase 2 and continued documenting Phase 1
 - [December 21, 2026 — HDD Backup Setup](12-21-26.md) — Installed a spare 4 TB HDD, configured it for VM backups, and tested backup retention and restoration.
 - [December 19, 2026 — Ubuntu Template and Snapshot](12-19-26.md) — Built an Ubuntu Server template and verified linked-clone snapshots by breaking and rolling back a VM.
 - [December 17, 2026 — PVE Security Hardening](12-17-26.md) — Strengthened PVE administration with a new root password, a sudo user, SSH keys, and TOTP.

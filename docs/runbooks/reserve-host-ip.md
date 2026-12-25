@@ -1,0 +1,1 @@
+## _Related: [Journal Log](../journal/12-13-26.md) and [Config](../../configs/interfaces-vmbr0.md)_
